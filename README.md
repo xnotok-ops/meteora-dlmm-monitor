@@ -28,14 +28,14 @@ After failed attempts with TypeScript (library compatibility issues with Solana 
 
 ## Project Structure
 
-meteora-dlmm-monitor/
-├── monitor.py          # Main monitoring loop
-├── config.py           # RPC endpoints, wallet config, thresholds
-├── dlmm_client.py      # Meteora DLMM on-chain data fetcher
-├── calculator.py       # P&L and fee calculations
-├── alerts.py           # Notification logic
-├── requirements.txt    # Python dependencies
-└── ecosystem.config.js # PM2 configuration
+    meteora-dlmm-monitor/
+    ├── monitor.py          # Main monitoring loop
+    ├── config.py           # RPC endpoints, wallet config, thresholds
+    ├── dlmm_client.py      # Meteora DLMM on-chain data fetcher
+    ├── calculator.py       # P&L and fee calculations
+    ├── alerts.py           # Notification logic
+    ├── requirements.txt    # Python dependencies
+    └── ecosystem.config.js # PM2 configuration
 
 
 ## Quick Start
